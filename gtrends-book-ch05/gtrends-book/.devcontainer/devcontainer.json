@@ -1,0 +1,8 @@
+{
+  "name": "gtrends-book",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "pip install -r requirements.txt",
+  "secrets": {
+    "YT_API_KEY": { "description": "YouTube Data API v3 key (Google Cloud Console)" }
+  }
+}
