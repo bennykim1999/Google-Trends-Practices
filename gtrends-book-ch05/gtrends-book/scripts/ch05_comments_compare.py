@@ -100,7 +100,7 @@ def main():
     ap = argparse.ArgumentParser()
     #ap.add_argument("--video", required=True, help="유튜브 영상 ID (watch?v= 뒤 11글자)")
     #ap.add_argument("--n", type=int, default=500, help="정렬마다 받을 댓글 수")
-    ap.add_argument("--video", default="abcdefghijk", help="유튜브 영상 ID (watch?v= 뒤 11글자)")
+    ap.add_argument("--video", default="aXhJcdXPyYI", help="유튜브 영상 ID (watch?v= 뒤 11글자)")
     ap.add_argument("--n", type=int, default=100, help="정렬마다 받을 댓글 수")
     #------------------
     ap.add_argument("--out", default="data")
