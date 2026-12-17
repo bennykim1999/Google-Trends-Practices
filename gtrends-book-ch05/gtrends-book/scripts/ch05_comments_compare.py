@@ -9,6 +9,20 @@
 """
 import argparse, os, sys, datetime as dt
 import pandas as pd
+import re
+from googleapiclient.errors import HttpError
+
+def safe_error(e):
+    """HttpError 에서 키가 든 주소를 빼고 상태와 이유만 돌려준다."""
+    reason = ""
+    try:
+        reason = e.error_details[0].get("reason", "")
+    except Exception:
+        pass
+    msg = re.sub(r"key=[^&\s]+", "key=***", str(e))
+    msg = re.sub(r"https?://\S+", "<url>", msg)
+    return f"API 오류 {e.resp.status} ({reason}): {msg[:200]}"
+
 from googleapiclient.discovery import build
 from langdetect import detect, DetectorFactory
 from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
@@ -19,12 +33,28 @@ REG = {"ko": "한국", "ja": "일본", "zh-cn": "중국", "zh-tw": "대만·홍�
        "fr": "프랑스어권", "de": "독일어권", "ru": "러시아어권", "ar": "아랍어권", "tr": "튀르키예", "hi": "인도"}
 
 
+#def fetch(yt, video_id, order, n):
+#    rows, tok = [], None
+#    while len(rows) < n:
+#        r = yt.commentThreads().list(part="snippet", videoId=video_id, order=order, maxResults=100,
+#                                     textFormat="plainText", pageToken=tok).execute()
+#        for it in r["items"]:
 def fetch(yt, video_id, order, n):
     rows, tok = [], None
     while len(rows) < n:
-        r = yt.commentThreads().list(part="snippet", videoId=video_id, order=order, maxResults=100,
-                                     textFormat="plainText", pageToken=tok).execute()
+        try:
+            r = yt.commentThreads().list(part="snippet", videoId=video_id, order=order, maxResults=100,
+                                         textFormat="plainText", pageToken=tok).execute()
+        except HttpError as e:
+            hint = {"videoNotFound": "영상 ID가 틀렸습니다. watch?v= 뒤 11글자를 확인하세요.",
+                    "commentsDisabled": "댓글이 꺼진 영상입니다. 다른 영상을 고르세요.",
+                    "quotaExceeded": "오늘 할당량을 다 썼습니다. 내일 다시.",
+                    "accessNotConfigured": "프로젝트에 YouTube Data API v3 가 사용 설정되지 않았습니다.",
+                    "keyInvalid": "키가 잘못됐습니다. secret 값을 확인하세요."}
+            reason = (e.error_details[0].get("reason", "") if e.error_details else "")
+            sys.exit(safe_error(e) + "\n" + hint.get(reason, ""))
         for it in r["items"]:
+#---------------------------
             s = it["snippet"]["topLevelComment"]["snippet"]
             rows.append(dict(order=order, id=it["id"], published=s["publishedAt"],
                              likes=s["likeCount"], text=s["textDisplay"]))
@@ -68,8 +98,11 @@ def summarize(df, sia):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--video", required=True, help="유튜브 영상 ID (watch?v= 뒤 11글자)")
-    ap.add_argument("--n", type=int, default=500, help="정렬마다 받을 댓글 수")
+    #ap.add_argument("--video", required=True, help="유튜브 영상 ID (watch?v= 뒤 11글자)")
+    #ap.add_argument("--n", type=int, default=500, help="정렬마다 받을 댓글 수")
+    ap.add_argument("--video", default="abcdefghijk", help="유튜브 영상 ID (watch?v= 뒤 11글자)")
+    ap.add_argument("--n", type=int, default=100, help="정렬마다 받을 댓글 수")
+    #------------------
     ap.add_argument("--out", default="data")
     a = ap.parse_args()
 
