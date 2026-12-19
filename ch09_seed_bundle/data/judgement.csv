@@ -1,0 +1,34 @@
+후보,양수주,비율,씨앗상관,판정,비고
+comida japonesa,262,100.0,0.48,단독,
+topokki,259,98.9,0.68,단독,
+kimchi receita,178,67.9,0.14,단독,
+kimchi coreano,104,39.7,0.26,단독,
+o que é kimchi,65,24.8,0.09,단독,
+kimchi comida,48,18.3,0.23,뭉치,사건어(4주/52주 97%)
+kimchi como fazer,30,11.5,0.05,뭉치,사건어(4주/52주 100%)
+how to make kimchi,28,10.7,0.97,뭉치,씨앗과 중복(상관 0.97)
+kimchi jjigae,28,10.7,0.98,뭉치,씨앗과 중복(상관 0.98)
+receita de kimchi,27,10.3,-0.04,뭉치,사건어(4주/52주 98%)
+tteokbokki near me,25,9.5,0.97,뭉치,씨앗과 중복(상관 0.97)
+kimchi comida coreana,16,6.1,0.02,뭉치,사건어(4주/52주 100%)
+queria morrer mas no céu não tem tteokbokki,15,5.7,0.05,뭉치,사건어(4주/52주 100%)
+comida coreana sp,11,4.2,-0.03,뭉치,사건어(4주/52주 100%)
+tteokbokki receita,6,2.3,0.0,뭉치,
+loja de comida coreana,5,1.9,0.03,제외,사건어(4주/52주 98%)
+comida coreana curitiba,5,1.9,0.21,제외,사건어(4주/52주 100%)
+tteokbokki coreano,4,1.5,-0.01,제외,사건어(4주/52주 100%)
+comida coreana topokki,4,1.5,0.06,제외,사건어(4주/52주 100%)
+restaurante de comida coreana,4,1.5,-0.04,제외,사건어(4주/52주 100%)
+comprar comida coreana,2,0.8,-0.04,제외,사건어(4주/52주 100%)
+ascidia comida coreana,2,0.8,0.22,제외,사건어(4주/52주 100%)
+comida coreana tteokbokki,1,0.4,-0.02,제외,
+tempero para kimchi,0,0.0,,제외,
+kimchi coral island,0,0.0,,제외,
+tteokbokki comprar,0,0.0,,제외,
+i want to die but i want to eat tteokbokki,0,0.0,,제외,
+"queria morrer, mas no céu não tem tteokbokki",0,0.0,,제외,
+tteokbokki ingredientes,0,0.0,,제외,
+queria morrer mas no céu não tem tteokbokki pdf,0,0.0,,제외,
+queria morrer mas no céu não tem tteokbokki epub,0,0.0,,제외,
+kimpa comida coreana,0,0.0,,제외,
+poki comida coreana,0,0.0,,제외,

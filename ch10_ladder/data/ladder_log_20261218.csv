@@ -1,0 +1,55 @@
+term,rung,anchor,anchor_mean,term_mean,size,status
+tteokbokki,1,kimchi,13.58,4.11,0.3031,ok
+comida coreana,1,kimchi,13.58,8.89,0.6548,ok
+topokki,1,kimchi,13.58,4.47,0.3292,ok
+comidas coreanas,1,kimchi,13.58,1.95,0.1437,too_small
+receita kimchi,1,kimchi,13.58,0.91,0.0672,too_small
+kimchi coreano,1,kimchi,13.58,0.41,0.0301,too_small
+o que é kimchi,1,kimchi,13.58,0.26,0.0188,too_small
+kimchi jjigae,1,kimchi,13.58,0.8,0.0588,too_small
+how to make kimchi,1,kimchi,13.58,0.85,0.0627,too_small
+kimpa,1,kimchi,13.58,0.12,0.0087,too_small
+tteokbokki near me,1,kimchi,13.58,0.77,0.0568,too_small
+kimchi pancake,1,kimchi,13.58,0.78,0.0574,too_small
+queria morrer mas no céu não tem tteokbokki,1,kimchi,13.58,0.06,0.0042,too_small
+loja de comida coreana,1,kimchi,13.58,0.01,0.0006,too_small
+restaurante de comida coreana,1,kimchi,13.58,0.01,0.0006,too_small
+mukeunji,1,kimchi,13.58,0.03,0.002,too_small
+comida coreana comprar,1,kimchi,13.58,0.0,0.0,too_small
+como fazer tteokbokki,1,kimchi,13.58,0.0,0.0,too_small
+tempero pronto para kimchi,1,kimchi,13.58,0.0,0.0,too_small
+kimchi coral island,1,kimchi,13.58,0.0,0.0,too_small
+bibimbap,1,kimchi,13.58,2.74,0.2021,ok
+soju,1,kimchi,13.58,10.52,0.7745,ok
+ramen coreano,1,kimchi,13.58,0.0,0.0003,too_small
+kimbap,1,kimchi,13.58,3.25,0.2395,ok
+comidas coreanas,2,bibimbap,9.45,6.77,0.1448,ok
+receita kimchi,2,bibimbap,9.45,3.24,0.0694,ok
+kimchi coreano,2,bibimbap,9.45,1.46,0.0313,too_small
+o que é kimchi,2,bibimbap,9.45,0.88,0.0188,too_small
+kimchi jjigae,2,bibimbap,8.96,2.57,0.058,ok
+how to make kimchi,2,bibimbap,8.96,2.8,0.0632,ok
+kimpa,2,bibimbap,8.96,0.42,0.0095,too_small
+tteokbokki near me,2,bibimbap,8.96,2.49,0.0561,ok
+kimchi pancake,2,bibimbap,9.45,2.69,0.0576,ok
+queria morrer mas no céu não tem tteokbokki,2,bibimbap,9.45,0.21,0.0045,too_small
+loja de comida coreana,2,bibimbap,9.45,0.04,0.0008,too_small
+restaurante de comida coreana,2,bibimbap,9.45,0.03,0.0007,too_small
+mukeunji,2,bibimbap,9.45,0.1,0.0021,too_small
+comida coreana comprar,2,bibimbap,9.45,0.0,0.0,too_small
+como fazer tteokbokki,2,bibimbap,9.45,0.0,0.0,too_small
+tempero pronto para kimchi,2,bibimbap,9.45,0.0,0.0,too_small
+kimchi coral island,2,bibimbap,9.45,0.0,0.0,too_small
+ramen coreano,2,bibimbap,9.45,0.02,0.0003,too_small
+kimchi coreano,3,tteokbokki near me,2.97,1.69,0.0319,too_small
+o que é kimchi,3,tteokbokki near me,2.97,1.0,0.0188,too_small
+kimpa,3,tteokbokki near me,2.97,0.49,0.0092,too_small
+queria morrer mas no céu não tem tteokbokki,3,tteokbokki near me,2.97,0.23,0.0043,too_small
+loja de comida coreana,3,tteokbokki near me,2.97,0.04,0.0008,too_small
+restaurante de comida coreana,3,tteokbokki near me,2.97,0.04,0.0008,too_small
+mukeunji,3,tteokbokki near me,2.97,0.11,0.0022,too_small
+comida coreana comprar,3,tteokbokki near me,2.97,0.0,0.0,too_small
+como fazer tteokbokki,3,tteokbokki near me,2.97,0.0,0.0,too_small
+tempero pronto para kimchi,3,tteokbokki near me,2.97,0.0,0.0,too_small
+kimchi coral island,3,tteokbokki near me,2.97,0.0,0.0,too_small
+ramen coreano,3,tteokbokki near me,2.97,0.02,0.0004,too_small

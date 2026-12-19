@@ -1,0 +1,13 @@
+tier,term,size,share_pct,corr_with_bundle,pos_share_single
+-2,receita kimchi,0.0694,22.8,-0.167,67.9
+-2,how to make kimchi,0.0632,20.8,0.99,10.7
+-2,kimchi jjigae,0.058,19.1,0.995,10.7
+-2,kimchi pancake,0.0576,18.9,0.995,8.4
+-2,tteokbokki near me,0.0561,18.4,0.994,9.5
+-1,soju,0.7745,29.2,0.518,100.0
+-1,comida coreana,0.6548,24.7,0.53,100.0
+-1,topokki,0.3292,12.4,0.556,98.9
+-1,tteokbokki,0.3031,11.4,0.841,99.6
+-1,kimbap,0.2395,9.0,0.822,96.2
+-1,bibimbap,0.2021,7.6,0.786,97.7
+-1,comidas coreanas,0.1448,5.5,0.122,97.3
